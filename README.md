@@ -126,4 +126,15 @@ fetch("/api/resources");
 npm run dev
 ```
 
+## 6 How to start a new project
+
+```text
+Click "Use this template" > "Create a new repository".
+
+Give your new project a name (e.g., my-cool-todo-app).
+
+GitHub will copy all the files (except the .git history) into a brand-new repo for you.
+
+You just git clone your new project, run npm install, and you're ready to code!
 ---
+```
